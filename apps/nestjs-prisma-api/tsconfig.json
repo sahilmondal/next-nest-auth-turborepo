@@ -1,5 +1,7 @@
 {
+  "extends": "@workspace/typescript-config/nest-api.json",
   "compilerOptions": {
+    "rootDir": ".",
     "target": "ES2022",
     "module": "ESNext",
     "moduleResolution": "Bundler",
@@ -12,5 +14,6 @@
     "experimentalDecorators": true,
     "outDir": "dist"
   },
-  "include": ["src/**/*.ts"]
+  "include": ["src/**/*.ts"],
+  "exclude": ["node_modules", "dist"]
 }
