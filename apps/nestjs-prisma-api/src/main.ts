@@ -7,7 +7,9 @@ import cookieParser from 'cookie-parser';
 import { AppModule } from './app.module.js';
 
 async function bootstrap() {
-  const app = await NestFactory.create(AppModule);
+  const app = await NestFactory.create(AppModule, {
+    logger: ['error', 'warn', 'log'], // Adjust log levels as needed
+  });
 
   // Cookie parsing (required for HttpOnly refresh token cookie)
   app.use(cookieParser());
