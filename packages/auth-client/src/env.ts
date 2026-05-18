@@ -1,4 +1,4 @@
-import type { PublicAuthEnv } from "./types.js"
+import type { PublicAuthEnv } from "./types.ts"
 
 function readNextPublicApiUrl(): string | undefined {
   if (typeof process === "undefined" || !process.env) {
@@ -64,9 +64,7 @@ function readViteGithub(): boolean {
 /** Resolve public auth-related env for client bundles (Next or Vite). */
 export function getPublicAuthEnv(): PublicAuthEnv {
   const apiBaseUrl =
-    readNextPublicApiUrl() ??
-    readViteApiUrl() ??
-    "http://localhost:3000"
+    readNextPublicApiUrl() ?? readViteApiUrl() ?? "http://localhost:3000"
 
   const googleEnabled = readNextGoogle() || readViteGoogle()
   const githubEnabled = readNextGithub() || readViteGithub()

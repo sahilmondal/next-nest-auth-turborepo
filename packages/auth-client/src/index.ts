@@ -1,4 +1,4 @@
-export * from "./types.js"
+export * from "./types.ts"
 export {
   AuthApiError,
   forgotPasswordRequest,
@@ -9,6 +9,6 @@ export {
   refreshRequest,
   registerRequest,
   resetPasswordRequest,
-} from "./api.js"
-export { getPublicAuthEnv } from "./env.js"
-export { useAuthStore } from "./store.js"
+} from "./api.ts"
+export { getPublicAuthEnv } from "./env.ts"
+export { useAuthStore } from "./store.ts"

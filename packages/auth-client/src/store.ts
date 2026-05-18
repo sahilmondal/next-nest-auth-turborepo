@@ -7,10 +7,9 @@ import {
   refreshRequest,
   registerRequest,
   resetPasswordRequest,
-} from "./api.js"
-import { getPublicAuthEnv } from "./env.js"
-import { AuthStatus, type AuthState } from "./types.js"
-
+} from "./api.ts"
+import { getPublicAuthEnv } from "./env.ts"
+import { AuthStatus, type AuthState } from "./types.ts"
 
 function baseUrl() {
   return getPublicAuthEnv().apiBaseUrl

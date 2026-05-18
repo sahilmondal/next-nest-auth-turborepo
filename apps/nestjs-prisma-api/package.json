@@ -10,7 +10,8 @@
     "db:generate": "bun x prisma generate --config prisma.config.ts",
     "db:push": "bun x prisma db push --config prisma.config.ts",
     "db:migrate": "bun x prisma migrate dev --config prisma.config.ts",
-    "db:seed": "bun x prisma db seed --config prisma.config.ts"
+    "db:seed": "bun x prisma db seed --config prisma.config.ts",
+    "db:studio": "bun x prisma studio --config prisma.config.ts"
   },
   "dependencies": {
     "@nestjs/common": "^11.1.17",

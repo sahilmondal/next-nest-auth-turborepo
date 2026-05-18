@@ -1,4 +1,4 @@
-import type { AuthTokensResponse, AuthUser } from "./types.js"
+import type { AuthTokensResponse, AuthUser } from "./types.ts"
 
 export type ApiErrorBody = {
   statusCode: number
