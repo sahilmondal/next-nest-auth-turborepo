@@ -1,15 +1,14 @@
-﻿import Link from "next/link"
-
-import { Button } from "@workspace/ui/components/button"
+﻿import { Button } from "@workspace/ui"
+import Link from "next/link"
 
 export default function HomePage() {
   return (
     <div className="flex min-h-svh flex-col items-center justify-center gap-6 p-6">
       <div className="flex max-w-md flex-col items-center gap-4 text-center">
         <h1 className="text-xl font-medium">Next.js app</h1>
-        <p className="text-muted-foreground text-sm leading-relaxed">
-          SaaS starter on the App Router. Use auth routes to sign in or create an
-          account.
+        <p className="text-sm leading-relaxed text-muted-foreground">
+          SaaS starter on the App Router. Use auth routes to sign in or create
+          an account.
         </p>
         <div className="flex flex-wrap justify-center gap-2">
           <Button asChild>

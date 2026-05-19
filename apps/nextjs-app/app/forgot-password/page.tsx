@@ -1,4 +1,4 @@
-﻿import { ForgotPasswordForm } from "@/features/auth/forgot-password-form"
+﻿import { ForgotPasswordForm } from "@workspace/ui"
 
 export default function ForgotPasswordPage() {
   return <ForgotPasswordForm />

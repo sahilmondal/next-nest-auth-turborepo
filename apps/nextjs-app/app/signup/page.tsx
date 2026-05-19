@@ -1,4 +1,4 @@
-﻿import { SignupForm } from "@/features/auth/signup-form"
+﻿import { SignupForm } from "@workspace/ui"
 
 export default function SignupPage() {
   return <SignupForm />
