@@ -132,29 +132,36 @@ cd next-nest-auth-turborepo
 Create `.env` file in `apps/nestjs-prisma-api/`:
 
 ```env
-# Database
-DATABASE_URL="postgresql://user:password@localhost:5432/auth_db"
+# nestjs-prisma-api — copy to `.env` in this folder
+
+NODE_ENV=development
+PORT=3009
+DATABASE_URL=postgresql://postgres:postgres@localhost:5432/nestjs_prisma
 
 # JWT
-JWT_SECRET="your-super-secret-jwt-key"
-JWT_EXPIRATION="24h"
+JWT_ACCESS_SECRET=change-me-access-secret-min-32-chars-long!!
+ACCESS_TOKEN_TTL=15m
+REFRESH_TOKEN_TTL_DAYS=7
 
-# Google OAuth (Optional)
-GOOGLE_CLIENT_ID="your-google-client-id"
-GOOGLE_CLIENT_SECRET="your-google-client-secret"
-GOOGLE_CALLBACK_URL="http://localhost:3009/auth/google/callback"
+# CORS / URLs
+FRONTEND_ORIGINS=http://localhost:3000,http://localhost:3001
+API_PUBLIC_URL=http://localhost:3009
+OAUTH_SUCCESS_REDIRECT=http://localhost:3001/dashboard // Set to your frontend dashboard or home page
+PASSWORD_RESET_URL_BASE=http://localhost:3001/reset-password // Set to your frontend password reset page
 
-# GitHub OAuth (Optional)
-GITHUB_CLIENT_ID="your-github-client-id"
-GITHUB_CLIENT_SECRET="your-github-client-secret"
-GITHUB_CALLBACK_URL="http://localhost:3009/auth/github/callback"
+# OAuth (disabled by default — set client IDs when enabling)
+AUTH_GOOGLE_ENABLED=false
+AUTH_GITHUB_ENABLED=false
+GOOGLE_CLIENT_ID=
+GOOGLE_CLIENT_SECRET=
+GITHUB_CLIENT_ID=
+GITHUB_CLIENT_SECRET=
 
-# Email Service (Resend)
-RESEND_API_KEY="your-resend-api-key"
+# Mail — set MAIL_MODE=resend and fill RESEND_API_KEY for production
+MAIL_MODE=console
+RESEND_API_KEY=
+RESEND_FROM=noreply@yourdomain.com
 
-# Application
-APP_ENV="development"
-PORT=3009
 ```
 
 #### Next.js App Environment (apps/nextjs-app)
@@ -163,13 +170,9 @@ Create `.env.local` file in `apps/nextjs-app/`:
 
 ```env
 # API
-NEXT_PUBLIC_API_URL="http://localhost:3009"
-
-# Google OAuth (Optional)
-NEXT_PUBLIC_GOOGLE_CLIENT_ID="your-google-client-id"
-
-# GitHub OAuth (Optional)
-NEXT_PUBLIC_GITHUB_CLIENT_ID="your-github-client-id"
+NEXT_PUBLIC_API_URL=http://localhost:3009 // URL of the NestJS API
+NEXT_PUBLIC_AUTH_GOOGLE_ENABLED=false // Set to true if enabling Google OAuth in the backend
+NEXT_PUBLIC_AUTH_GITHUB_ENABLED=false // Set to true if enabling GitHub OAuth in the backend
 ```
 
 ### 3. Install Dependencies
