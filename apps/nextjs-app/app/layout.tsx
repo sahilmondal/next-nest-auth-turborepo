@@ -2,7 +2,7 @@
 
 import "@workspace/ui/globals.css"
 
-import { ThemeProvider } from "@/components/theme-provider"
+import { ThemeProvider } from "@/ui-core/themeProvider"
 
 export const metadata: Metadata = {
   title: "SaaS Starter",

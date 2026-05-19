@@ -1,5 +1,5 @@
-﻿import { RequireAuth } from "@/features/auth/require-auth"
-import { DashboardView } from "@/features/dashboard/dashboard-view"
+﻿import { DashboardView } from "@/components/dashboard/dashboardView"
+import { RequireAuth } from "@workspace/ui"
 
 export default function DashboardPage() {
   return (

@@ -20,9 +20,7 @@
       }
     ],
     "paths": {
-      "@/*": ["./*"],
-      "@workspace/ui/*": ["../../packages/ui/src/*"],
-      "@workspace/auth-client/*": ["../../packages/auth-client/src/*"]
+      "@/*": ["./*"]
     }
   },
   "include": [

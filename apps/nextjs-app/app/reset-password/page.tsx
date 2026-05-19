@@ -1,4 +1,4 @@
-﻿import { ResetPasswordForm } from "@/features/auth/reset-password-form"
+﻿import { ResetPasswordForm } from "@workspace/ui"
 
 export default function ResetPasswordPage() {
   return <ResetPasswordForm />
