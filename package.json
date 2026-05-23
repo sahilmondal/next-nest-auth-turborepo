@@ -22,7 +22,9 @@
     "node": ">=20"
   },
   "workspaces": [
-    "apps/*",
+    "ui/apps/*",
+    "ui/shared/*",
+    "api/*",
     "packages/*"
   ]
 }

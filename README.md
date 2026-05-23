@@ -325,10 +325,10 @@ This will place the UI component in the `packages/ui/src/components` directory.
 
 ## Using Shared Components
 
-Import components from the `@workspace/ui` package:
+Import components from the `@workspace/ui-core` package:
 
 ```tsx
-import { Button, Card, Input } from "@workspace/ui";
+import { Button, Card, Input } from "@workspace/ui-core";
 ```
 
 ## Using Auth Client

@@ -60,7 +60,7 @@ module.exports = {
 
 ### 2. React Internal Config (`react-internal.js`)
 
-Extended config for React libraries (with `@workspace/ui`):
+Extended config for React libraries (with `@workspace/ui-core`):
 
 ```javascript
 module.exports = {
